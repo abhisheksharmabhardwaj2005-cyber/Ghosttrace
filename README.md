@@ -1,3 +1,12 @@
+# 👻 GhostTrace
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python"/>
+  <img src="https://img.shields.io/badge/Platform-Linux-green?style=for-the-badge&logo=linux"/>
+  <img src="https://img.shields.io/badge/Type-OSINT%20Tool-red?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Use-Educational%20Only-yellow?style=for-the-badge"/>
+</p>
+
 ```
   ██████  ██░ ██  ▒█████    ██████ ▄▄▄█████▓ ██▀███   ▄▄▄       ▄████▄  ▓█████
 ▒██    ▒ ▓██░ ██▒▒██▒  ██▒▒██    ▒ ▓  ██▒ ▓▒▓██ ▒ ██▒▒████▄    ▒██▀ ▀█  ▓█   ▀
@@ -6,37 +15,20 @@
 ▒██████▒▒░▓█▒░██▓░ ████▓▒░▒██████▒▒  ▒██▒ ░ ░██▓ ▒██▒ ▓█   ▓██▒▒ ▓███▀ ░░▒████▒
 ```
 
-<h1 align="center">GhostTrace 👻</h1>
-<p align="center">
-  <b>OSINT Framework Tool for Cybersecurity Research</b><br/>
-  <i>Educational Use Only</i>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python"/>
-  <img src="https://img.shields.io/badge/Platform-Linux-orange?style=for-the-badge&logo=linux"/>
-  <img src="https://img.shields.io/badge/Type-OSINT-red?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Use-Educational-green?style=for-the-badge"/>
-</p>
+> **GhostTrace** is an OSINT (Open Source Intelligence) framework tool built for cybersecurity research and educational purposes.
 
 ---
 
-## 🔍 What is GhostTrace?
-
-GhostTrace is a Python-based OSINT (Open Source Intelligence) framework that helps cybersecurity researchers gather publicly available information. It includes multiple modules for investigating usernames, IPs, emails, domains, and phone numbers.
-
----
-
-## ⚡ Features
+## 🔍 Features
 
 | Module | Description |
 |--------|-------------|
-| 👤 Username Search | Find username across multiple platforms |
-| 🌐 IP Lookup | Get geolocation and info of any IP address |
-| 📧 Email Lookup | Investigate email addresses |
-| 🔎 DNS Lookup | Query DNS records of any domain |
-| 📋 WHOIS Lookup | Get domain registration details |
-| 📱 Phone Lookup | Gather info from phone numbers |
+| 👤 **Username Search** | Search a username across 50+ platforms |
+| 🌐 **IP Lookup** | Get geolocation, ISP, and network info of any IP |
+| 📧 **Email Lookup** | Investigate email addresses for OSINT data |
+| 🔎 **DNS Lookup** | Query DNS records (A, MX, NS, TXT, etc.) |
+| 📋 **WHOIS Lookup** | Get domain registration and ownership info |
+| 📱 **Phone Lookup** | Identify carrier, region, and validity of phone numbers |
 
 ---
 
@@ -44,13 +36,30 @@ GhostTrace is a Python-based OSINT (Open Source Intelligence) framework that hel
 
 ```bash
 # Clone the repository
-git clone https://github.com/abhisheksharmabhardwaj2005-cyber/ghosttrace.git
-
-# Go into the directory
-cd ghosttrace
+git clone https://github.com/abhisheksharmabhardwaj2005-cyber/Ghosttrace.git
+cd Ghosttrace
 
 # Install dependencies
 pip install -r requirements.txt
+
+# Run the tool
+python3 ghosttrace.py
+```
+
+---
+
+## 📦 Requirements
+
+- Python 3.x
+- Kali Linux / Any Linux distro (recommended)
+
+**Python Libraries:**
+```
+requests
+rich
+dnspython
+python-whois
+phonenumbers
 ```
 
 ---
@@ -58,10 +67,10 @@ pip install -r requirements.txt
 ## 🚀 Usage
 
 ```bash
-python ghosttrace.py
+python3 ghosttrace.py
 ```
 
-Then select a module from the menu:
+After running, you'll see an interactive menu:
 
 ```
 [1] Username Search
@@ -73,35 +82,40 @@ Then select a module from the menu:
 [0] Exit
 ```
 
+Just select a module number and enter the target info.
+
 ---
 
-## 📋 Requirements
+## 📸 Screenshots
 
-- Python 3.x
-- Linux (Kali Linux recommended)
-
-Dependencies (auto-installed via requirements.txt):
 ```
-requests
-rich
-dnspython
-python-whois
-phonenumbers
+  Select > 2
+  Enter IP address: 8.8.8.8
+  → IP: 8.8.8.8 | Country: US | ISP: Google LLC | ...
 ```
 
 ---
 
 ## ⚠️ Disclaimer
 
-> This tool is made for **educational purposes only**. The developer is not responsible for any misuse. Always get proper authorization before performing any OSINT investigation.
+> This tool is made **strictly for educational and ethical cybersecurity research purposes only**.  
+> The developer is **not responsible** for any misuse or illegal activity.  
+> Always get **proper authorization** before performing any OSINT investigation.  
+> Use responsibly. 🛡️
 
 ---
 
-## 👨‍💻 Author
+## 👨‍💻 Developer
 
-**Abhishek Sharma**
-- GitHub: [@abhisheksharmabhardwaj2005-cyber](https://github.com/abhisheksharmabhardwaj2005-cyber)
+**Abhishek Sharma**  
+🛡️ Cybersecurity Learner | OSINT Researcher | Ethical Hacker in Progress  
+📍 Chandigarh, India  
+
+[![GitHub](https://img.shields.io/badge/GitHub-abhisheksharmabhardwaj2005--cyber-black?style=flat&logo=github)](https://github.com/abhisheksharmabhardwaj2005-cyber)
 
 ---
 
-<p align="center">⭐ Star this repo if you found it useful!</p>
+## ⭐ Support
+
+Agar yeh tool useful laga toh **Star ⭐** zaroor do!  
+Issues aur suggestions ke liye **Issues tab** use karo.
